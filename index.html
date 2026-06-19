@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="Description" content="Portafolio Yandri Buele - TIC, Redes, Ciberseguridad, AWS, Power BI, Desarrollo Web" />
+    <title>Yandri Buele | TIC · Redes · Ciberseguridad · Dev Web</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/primeflex@^3/primeflex.css">
+    <link rel="stylesheet" href="https://unpkg.com/primeflex/themes/saga-blue.css">
+    <script src="https://kit.fontawesome.com/b3f17f1dac.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="flex w-full fixed top-0 z-1">
+        <nav class="flex justify-content-between w-full navbar">
+            <span class="logo cursor-pointer" onclick="scrollToSection('home')">
+                <img src="./assets/logo.png" alt="Logo portafolio" width="50" height="50">
+            </span>
+            <input type="checkbox" aria-label="Checkbox para mostrar y quitar hamburger menu" class="checkbox xl:hidden">
+            <div class="hamburger__lines">
+                <span class="line line1"></span>
+                <span class="line line2"></span>
+                <span class="line line3"></span>
+            </div>
+            <div class="header__info flex align-items-center gap-3">
+                <ul class="flex flex-column xl:flex-row list-none">
+                    <li onclick="scrollToSection('about')">Sobre mí</li>
+                    <li onclick="scrollToSection('services')">Áreas</li>
+                    <li onclick="scrollToSection('portfolio')">Proyectos</li>
+                    <li onclick="scrollToSection('contact')">Contacto</li>
+                </ul>
+                <div class="header__buttons flex align-items-center gap-2 pt-4">
+                    <div class="hireMe__button">
+                        <a href="mailto:yandribuele473@gmail.com" class="cursor-pointer no-underline border-round-lg text-xl xl:text-sm">Contrátame</a>
+                    </div>
+                    <div class="whatsapp__button">
+                        <a href="https://wa.me/5930992442247?text=Hola%20Yandri%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20tus%20servicios" target="_blank" class="cursor-pointer no-underline border-round-lg text-xl xl:text-sm whatsapp-btn">
+                            <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HOME PAGE -->
+    <div class="container">
+        <section id="home" class="home__page flex align-items-center justify-content-center xl:justify-content-between grid grid-nogutter gap-4">
+            <div class="left__content col-12 xl:col-6">
+                <div class="message__bubble triangle mb-4 md:mb-2">
+                    <div class="message__text p-2 sm:p-3 text-center"><p>Hola, Yo soy</p></div>
+                </div>
+                <h1 class="text-3xl sm:text-5xl md:text-7xl">Yandri Paul Buele Roman</h1>
+                <p class="text-gray-500 mt-2">Ing. Tecnologías de la Información · 7mo Semestre · UNEMI</p>
+                <div class="home__tags flex flex-wrap gap-2 mt-3">
+                    <span class="home__tag"><i class="fa-solid fa-network-wired"></i> Redes Cisco</span>
+                    <span class="home__tag"><i class="fa-solid fa-shield-halved"></i> Ciberseguridad</span>
+                    <span class="home__tag"><i class="fa-brands fa-aws"></i> AWS Cloud</span>
+                    <span class="home__tag"><i class="fa-solid fa-chart-column"></i> Power BI</span>
+                    <span class="home__tag"><i class="fa-solid fa-code"></i> Dev Web</span>
+                </div>
+                <div class="home__buttons flex align-items-center gap-2 mt-5 flex-wrap">
+                    <button onclick="scrollToSection('about')" class="cursor-pointer border-round-lg cv-button">Mi perfil</button>
+                    <button onclick="scrollToSection('portfolio')" class="cursor-pointer border-round-lg">Proyectos</button>
+                    <a href="https://wa.me/5930992442247?text=Hola%20Yandri%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20tus%20servicios" target="_blank" class="cursor-pointer border-round-lg no-underline whatsapp-home-btn">
+                        <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                    </a>
+                </div>
+            </div>
+            <div class="right__content col-9 sm:col-6 xl:col-5">
+                <img src="./assets/foto-perfil.jpeg" alt="Foto perfil Yandri Buele" width="100" height="100">
+            </div>
+        </section>
+
+        <!-- ABOUT ME -->
+        <section id="about" class="about__me w-full min-h-screen flex align-items-center">
+            <div class="aboutMe__content min-h-full flex flex-column pt-8 md:pt-0">
+                <div class="about__header flex flex-column md:flex-row align-items-center gap-4 mb-5">
+                    <div class="about__avatar">
+                        <img src="./assets/foto-perfil.jpeg" alt="Yandri Buele" class="avatar-img">
+                    </div>
+                    <div class="about__personal-info text-center md:text-left">
+                        <h1 class="text-3xl md:text-4xl">Yandri Paul Buele Román</h1>
+                        <p class="text-gray-400 text-lg">Ing. Tecnologías de la Información · 7mo Semestre · UNEMI</p>
+                        <div class="personal__details flex flex-wrap gap-3 mt-2 justify-content-center md:justify-content-start">
+                            <span><i class="fa-solid fa-location-dot"></i> Ecuador</span>
+                            <span><i class="fa-solid fa-phone"></i> 0992 442 247</span>
+                            <span><i class="fa-solid fa-car"></i> Licencia Tipo B</span>
+                        </div>
+                        <div class="social__personal-links flex gap-3 mt-3 justify-content-center md:justify-content-start">
+                            <a href="https://www.facebook.com/yandri.bueleroman?locale=es_LA" target="_blank" class="personal-social facebook" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="https://wa.me/5930992442247" target="_blank" class="personal-social whatsapp" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                            <a href="https://www.linkedin.com/in/yandri-paul-buele-rom%C3%A1n-8971b7253/" target="_blank" class="personal-social linkedin" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="https://github.com/Yandri007" target="_blank" class="personal-social github" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats__grid flex flex-wrap justify-content-center gap-4 mb-5">
+                    <div class="stat__card"><span class="stat__number">20+</span><span class="stat__label">Certificaciones</span></div>
+                    <div class="stat__card"><span class="stat__number">400+</span><span class="stat__label">Horas de formación</span></div>
+                    <div class="stat__card"><span class="stat__number">7°</span><span class="stat__label">Semestre TIC</span></div>
+                    <div class="stat__card"><span class="stat__number">5+</span><span class="stat__label">Áreas de dominio</span></div>
+                </div>
+
+                <div class="about__section mb-4">
+                    <h2 class="section__title"><i class="fa-solid fa-user"></i> Perfil profesional</h2>
+                    <p class="text-gray-400">
+                        Estudiante de 7mo semestre de Ingeniería en TICs con formación práctica en
+                        <strong style="color:#ff4900">redes (Cisco CLI, HSRP, EIGRP, Frame Relay)</strong>,
+                        <strong style="color:#ff4900">ciberseguridad (hacking ético, OWASP, gestión de riesgos)</strong>,
+                        <strong style="color:#ff4900">computación en la nube (AWS Cloud Practitioner)</strong>,
+                        <strong style="color:#ff4900">Business Intelligence (Power BI, ETL, DAX)</strong>
+                        y desarrollo web. Más de 20 certificaciones de AWS, IBM, LinkedIn Learning y el Ministerio
+                        del Trabajo del Ecuador. Disponible para pasantías o primer empleo. Aporto desde el primer día.
+                    </p>
+                </div>
+
+                <div class="about__grid grid">
+                    <div class="about__section col-12 md:col-6">
+                        <h2 class="section__title"><i class="fa-solid fa-graduation-cap"></i> Formación académica</h2>
+                        <div class="education__item">
+                            <h3>Ingeniería en Tecnologías de la Información</h3>
+                            <p class="text-gray-400">Universidad Estatal de Milagro (UNEMI) · En línea · 2022 – presente · 7mo semestre</p>
+                        </div>
+                        <div class="education__item mt-3">
+                            <h3>Inglés — Buckingham English Online (UNEMI)</h3>
+                            <p class="text-gray-400">Módulo C3 · 89.78 pts · Módulo C2-F1 · 90.41 pts · Módulo C2-F3 · 87.50 pts</p>
+                        </div>
+                    </div>
+                    <div class="about__section col-12 md:col-6">
+                        <h2 class="section__title"><i class="fa-solid fa-code"></i> Habilidades técnicas</h2>
+                        <div class="skills__tags flex flex-wrap gap-2">
+                            <span class="skill-tag highlight-tag">Cisco CLI / Packet Tracer</span>
+                            <span class="skill-tag highlight-tag">HSRP · EIGRP · Frame Relay</span>
+                            <span class="skill-tag highlight-tag">Hacking Ético / OWASP</span>
+                            <span class="skill-tag highlight-tag">AWS Cloud Practitioner</span>
+                            <span class="skill-tag highlight-tag">Power BI / DAX / ETL</span>
+                            <span class="skill-tag">Python · Data Analysis (IBM)</span>
+                            <span class="skill-tag">HTML · CSS · JavaScript</span>
+                            <span class="skill-tag">React JS · Angular</span>
+                            <span class="skill-tag">GitHub</span>
+                            <span class="skill-tag">Marketing Digital</span>
+                            <span class="skill-tag">Analítica Web</span>
+                            <span class="skill-tag">Growth Hacking</span>
+                            <span class="skill-tag">Gestión de Riesgos TI</span>
+                            <span class="skill-tag">IA Generativa</span>
+                            <span class="skill-tag">Optimización de Procesos</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about__section mt-4">
+                    <h2 class="section__title"><i class="fa-solid fa-certificate"></i> Certificaciones destacadas</h2>
+                    <div class="certifications__grid flex flex-wrap gap-3">
+                        <div class="cert__item"><span class="cert__badge aws">AWS</span><div class="cert__info"><h4>Cloud Practitioner Essentials (LATAM)</h4><p>Dic 2025</p></div></div>
+                        <div class="cert__item"><span class="cert__badge unemi">UNEMI</span><div class="cert__info"><h4>Seguridad Informática</h4><p>40 h · May–Jun 2026</p></div></div>
+                        <div class="cert__item"><span class="cert__badge unemi">UNEMI</span><div class="cert__info"><h4>Fundamentos para la Optimización de Procesos</h4><p>40 h · 2025</p></div></div>
+                        <div class="cert__item"><span class="cert__badge ibm">IBM</span><div class="cert__info"><h4>Data Analysis with Python</h4><p>Nov 2023</p></div></div>
+                        <div class="cert__item"><span class="cert__badge ibm">IBM</span><div class="cert__info"><h4>Python 101 for Data Science</h4><p>Nov 2023</p></div></div>
+                        <div class="cert__item"><span class="cert__badge linkedin">LinkedIn</span><div class="cert__info"><h4>Green Digital Skills</h4><p>24 h · Abr 2024</p></div></div>
+                        <div class="cert__item"><span class="cert__badge trabajo">Ministerio</span><div class="cert__info"><h4>Networking y Marketing Digital</h4><p>30 h · Sep 2025</p></div></div>
+                        <div class="cert__item"><span class="cert__badge trabajo">Ministerio</span><div class="cert__info"><h4>Analítica Web</h4><p>30 h · Jul 2025</p></div></div>
+                        <div class="cert__item"><span class="cert__badge trabajo">Ministerio</span><div class="cert__info"><h4>Growth Hacking</h4><p>30 h · Jul 2025</p></div></div>
+                        <div class="cert__item"><span class="cert__badge trabajo">Ministerio</span><div class="cert__info"><h4>Construcción de Marca</h4><p>30 h · Ago 2025</p></div></div>
+                        <div class="cert__item"><span class="cert__badge trabajo">Ministerio</span><div class="cert__info"><h4>Habilidades para el Empleo</h4><p>30 h · Sep 2025</p></div></div>
+                        <div class="cert__item"><span class="cert__badge hacker">Hacker Mentor</span><div class="cert__info"><h4>Hacking Ético Gamificado</h4><p>6 h · Mar 2024</p></div></div>
+                        <div class="cert__item"><span class="cert__badge linkedin">LinkedIn</span><div class="cert__info"><h4>Fundamentos de la Programación (Python)</h4><p>Feb 2024</p></div></div>
+                        <div class="cert__item"><span class="cert__badge linkedin">LinkedIn</span><div class="cert__info"><h4>GitHub Classroom Esencial</h4><p>Feb 2024</p></div></div>
+                        <div class="cert__item"><span class="cert__badge linkedin">LinkedIn</span><div class="cert__info"><h4>Qué es la IA Generativa</h4><p>Feb 2024</p></div></div>
+                        <div class="cert__item"><span class="cert__badge unemi">EPUNEMI</span><div class="cert__info"><h4>Jornada Académica TIC 2024</h4><p>40 h · Jun 2024</p></div></div>
+                        <div class="cert__item"><span class="cert__badge konstruedu">Konstruedu</span><div class="cert__info"><h4>Introducción a la Metodología BIM</h4><p>8 h · Mar 2024</p></div></div>
+                        <div class="cert__item"><span class="cert__badge p4h">P4H Bionics</span><div class="cert__info"><h4>Introduction to Intelligent Bionic Androids</h4><p>Mar 2024</p></div></div>
+                    </div>
+                </div>
+
+                <div class="about__section mt-4">
+                    <h2 class="section__title"><i class="fa-solid fa-circle-info"></i> Información adicional</h2>
+                    <div class="additional__info flex flex-wrap gap-4">
+                        <span><i class="fa-solid fa-car"></i> Licencia de conducir Tipo B</span>
+                        <span><i class="fa-solid fa-globe"></i> Portafolio web propio</span>
+                        <span><i class="fa-solid fa-language"></i> Inglés intermedio</span>
+                        <span><i class="fa-solid fa-location-dot"></i> Disponibilidad de reubicación</span>
+                        <span><i class="fa-brands fa-github"></i> github.com/Yandri007</span>
+                    </div>
+                </div>
+
+                <div class="about__actions flex flex-wrap gap-3 mt-5">
+                    <a href="./assets/CERTIFICACIONES.pdf" class="cursor-pointer no-underline border-round-lg cv-btn" download>
+                        <i class="fa-solid fa-download"></i> Descargar Certificaciones
+                    </a>
+                    <a href="mailto:yandribuele473@gmail.com" class="cursor-pointer no-underline border-round-lg hire-btn">
+                        <i class="fa-solid fa-paper-plane"></i> Contrátame
+                    </a>
+                    <a href="https://wa.me/5930995833657?text=Hola%20Yandri%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20tus%20servicios" target="_blank" class="cursor-pointer no-underline border-round-lg whatsapp-action-btn">
+                        <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- FREELANCER BANNER -->
+    <section class="freelancer mb-4 mt-4 min-w-full flex flex-column justify-content-center align-items-center">
+        <p class="text-sm">¿Tienes un proyecto en mente?</p>
+        <h1 class="text-center">Estoy disponible como freelancer</h1>
+        <div class="freelancer__buttons flex align-items-center gap-3 pt-4 flex-wrap justify-content-center">
+            <div class="hireMe__button">
+                <a href="mailto:yandribuele473@gmail.com" class="cursor-pointer no-underline border-round-lg">Escríbeme</a>
+            </div>
+            <div class="whatsapp__button">
+                <a href="https://wa.me/5930995833657?text=Hola%20Yandri%2C%20vi%20tu%20portafolio%20y%20me%20interesar%C3%ADa%20contratarte%20para%20un%20proyecto" target="_blank" class="cursor-pointer no-underline border-round-lg whatsapp-btn-large">
+                    <i class="fa-brands fa-whatsapp"></i> Contáctame por WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ÁREAS DE DOMINIO -->
+    <div class="container">
+        <section id="services" class="services min-h-full w-full pb-7">
+            <div class="services__title flex flex-column gap-3 text-center">
+                <h1 class="text-3xl md:text-5xl">Mis áreas de dominio</h1>
+                <p class="text-gray-400 text-sm md:text-base">
+                    Formación práctica en redes, ciberseguridad, cloud computing, inteligencia de negocios
+                    y desarrollo web. Desde configurar topologías Cisco hasta construir dashboards en Power BI
+                    o desplegar aplicaciones web completas.
+                </p>
+            </div>
+
+            <!-- Redes -->
+            <div class="services__area-label mt-7 mb-3">
+                <span class="area-label"><i class="fa-solid fa-network-wired"></i> Redes e Infraestructura</span>
+            </div>
+            <div class="services__card w-full grid grid-nogutter gap-5">
+                <div class="card flex align-items-center col-12 sm:col-6 lg:col-4 gap-3 p-2">
+                    <div class="service__logo flex align-items-center justify-content-center"><i class="fa-solid fa-network-wired"></i></div>
+                    <div class="service__name"><p>Cisco CLI / Packet Tracer</p><small>LAN · WAN · VLAN · OSI</small></div>
+                </div>
+                <div class="card flex align-items-center col-12 sm:col-6 lg:col-4 gap-3 p-2">
+                    <div class="service__logo flex align-items-center justify-content-center"><i class="fa-solid fa-arrows-spin"></i></div>
+                    <div class="service__name"><p>Protocolos de Enrutamiento</p><small>EIGRP · HSRP · Frame Relay</small></div>
+                </div>
+                <div class="card flex align-items-center col-12 sm:col-6 lg:col-4 gap-3 p-2">
+                    <div class="service__logo flex align-items-center justify-content-center"><i class="fa-solid fa-server"></i></div>
+                    <div class="service__name"><p>Escalabilidad de Redes</p><small>Topologías WAN · FHRP</small></div>
+                </div>
+            </div>
+
+            <!-- Ciberseguridad -->
+            <div class="services__area-label mt-5 mb-3">
+                <span class="area-label"><i class="fa-solid fa-shield-halved"></i> Ciberseguridad</span>
+            </div>
+            <div class="services__card w-full grid grid-nogutter gap-5">
+                <div class="card flex align-items-center col-12 sm:col-6 lg:col-4 gap-3 p-2">
+                    <div class="service__logo flex align-items-center justify-content-center"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="service__name"><p>Hacking Ético</p><small>Privilege escalation · Web hacking</small></div>
+                </div>
+                <div class="card flex align-items-center col-12 sm:col-6 lg:col-4 gap-3 p-2">
+                    <div class="service__logo flex align-items-center justify-content-center"><i class="fa-solid fa-bug-slash"></i></div>
+                    <div class="service__name"><p>OWASP Top 10</p><small>Seguridad web · Vulnerabilidades</small></div>
+                </div>
+                <div class="card flex align-items-center col-12 sm:col-6 lg:col-4 gap-3 p-2">
+                    <div class="service__logo flex align-items-center justify-content-center"><i class="fa-solid fa-lock"></i></div>
+                    <div class="service__name"><p>Gestión de Riesgos TI</p><small>Criptografía · ISO · Normas</small></div>
+                </div>
+            </div>
+
+            <!-- Cloud y BI -->
+            <div class="services__area-label mt-5 mb-3">
+                <span class="area-label"><i class="fa-solid fa-cloud"></i> Cloud & Business Intelligence</span>
+            </div>
+            <div class="services__card w-full grid grid-nogutter gap-5">
+                <div class="card flex align-items-center col-12 sm:col-6 lg:col-4 gap-3 p-2">
+                    <div class="service__logo flex align-items-center justify-content-center"><i class="fa-brands fa-aws"></i></div>
+                    <div class="service__name"><p>AWS Cloud</p><small>Cloud Practitioner Certified</small></div>
+                </div>
+                <div class="card flex align-items-center col-12 sm:col-6 lg:col-4 gap-3 p-2">
+                    <div class="service__logo flex align-items-center justify-content-center"><i class="fa-solid fa-chart-column"></i></div>
+                    <div class="service__name"><p>Power BI / BI</p><small>DAX · ETL · Dashboards</small></div>
+                </div>
+                <div class="card flex align-items-center col-12 sm:col-6 lg:col-4 gap-3 p-2">
+                    <div class="service__logo flex align-items-center justify-content-center"><i class="fa-brands fa-python"></i></div>
+                    <div class="service__name"><p>Python · Data Analysis</p><small>IBM Certified · Data Science</small></div>
+                </div>
+            </div>
+
+            <!-- Dev Web -->
+            <div class="services__area-label mt-5 mb-3">
+                <span class="area-label"><i class="fa-solid fa-code"></i> Desarrollo Web</span>
+            </div>
+            <div class="services__card w-full grid grid-nogutter gap-5">
+                <div class="card flex align-items-center col-12 sm:col-6 lg:col-4 gap-3 p-2">
+                    <div class="service__logo flex align-items-center justify-content-center"><i class="fa-brands fa-html5"></i></div>
+                    <div class="service__name"><p>HTML · CSS · JavaScript</p><small>Diseño responsivo · UI/UX</small></div>
+                </div>
+                <div class="card flex align-items-center col-12 sm:col-6 lg:col-4 gap-3 p-2">
+                    <div class="service__logo flex align-items-center justify-content-center"><i class="fa-brands fa-react"></i></div>
+                    <div class="service__name"><p>React JS · Angular</p><small>Componentes · SPA</small></div>
+                </div>
+                <div class="card flex align-items-center col-12 sm:col-6 lg:col-4 gap-3 p-2">
+                    <div class="service__logo flex align-items-center justify-content-center"><i class="fa-brands fa-wordpress"></i></div>
+                    <div class="service__name"><p>WordPress · CMS</p><small>E-commerce · Landing pages</small></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PORTAFOLIO -->
+        <section id="portfolio" class="portfolio min-h-full w-full pb-8 pt-8">
+            <div class="portfolio__title flex flex-column gap-3 text-center">
+                <h1 class="text-3xl md:text-5xl">Mis proyectos</h1>
+                <p class="text-gray-400 text-sm md:text-base">
+                    Diseños y desarrollos web. Cada proyecto refleja atención al detalle, diseño intuitivo y código estructurado.
+                </p>
+            </div>
+            <div class="portfolio__gallery">
+                <div class="gallery__categories mb-5 mt-5">
+                    <ul class="flex list-none flex-wrap justify-content-center gap-3">
+                        <li class="filter-item active" data-filter="all">Todos</li>
+                        <li class="filter-item" data-filter="gym">Gimnasio</li>
+                        <li class="filter-item" data-filter="tours__Web">Tours web</li>
+                        <li class="filter-item" data-filter="world__Tours">Inmobiliaria</li>
+                        <li class="filter-item" data-filter="e__commerce">E-commerce</li>
+                    </ul>
+                </div>
+                <div class="proyect__gallery flex justify-content-center align-items-center flex-wrap gap-3">
+                    <div class="project__card tours__Web">
+                        <img src="./assets/proyecto-1.png" alt="Travel Tours">
+                        <div class="overlay"></div>
+                        <div class="project__info flex w-full flex-column justify-content-center align-items-center text-center">
+                            <h2>Travel Tours</h2>
+                            <p>Plataforma web para agencias de viajes con diseño visual inmersivo y experiencia de usuario optimizada.</p>
+                            <span><i class="fa-solid fa-arrow-right-long"></i></span>
+                        </div>
+                    </div>
+                    <div class="project__card e__commerce">
+                        <img src="./assets/proyecto-2.png" alt="Tienda Online">
+                        <div class="overlay"></div>
+                        <div class="project__info flex w-full flex-column justify-content-center align-items-center text-center">
+                            <h2>Tienda Online</h2>
+                            <p>E-commerce con catálogo de productos, navegación fluida y estructura orientada a conversión de ventas.</p>
+                            <span><i class="fa-solid fa-arrow-right-long"></i></span>
+                        </div>
+                    </div>
+                    <div class="project__card tours__Web">
+                        <img src="./assets/proyecto-3.png" alt="Inmobiliaria Web">
+                        <div class="overlay"></div>
+                        <div class="project__info flex w-full flex-column justify-content-center align-items-center text-center">
+                            <h2>Inmobiliaria Web</h2>
+                            <p>Sistema web para gestión y publicación de propiedades con fichas detalladas y buscador avanzado.</p>
+                            <span><i class="fa-solid fa-arrow-right-long"></i></span>
+                        </div>
+                    </div>
+                    <div class="project__card gym">
+                        <img src="./assets/proyecto-4.jpeg" alt="GymFit">
+                        <div class="overlay"></div>
+                        <div class="project__info flex w-full flex-column justify-content-center align-items-center text-center">
+                            <h2>GymFit</h2>
+                            <p>Web para gimnasio con planes, entrenadores y diseño energético enfocado en captar nuevos clientes.</p>
+                            <span><i class="fa-solid fa-arrow-right-long"></i></span>
+                        </div>
+                    </div>
+                    <div class="project__card world__Tours">
+                        <img src="./assets/proyecto-5.jpg" alt="PropiedadesEC">
+                        <div class="overlay"></div>
+                        <div class="project__info flex w-full flex-column justify-content-center align-items-center text-center">
+                            <h2>PropiedadesEC</h2>
+                            <p>Portal inmobiliario con diseño profesional enfocado en facilitar búsqueda y toma de decisiones.</p>
+                            <span><i class="fa-solid fa-arrow-right-long"></i></span>
+                        </div>
+                    </div>
+                    <div class="project__card tours__Web">
+                        <img src="./assets/proyecto-6.webp" alt="Aventura Tours">
+                        <div class="overlay"></div>
+                        <div class="project__info flex w-full flex-column justify-content-center align-items-center text-center">
+                            <h2>Aventura Tours</h2>
+                            <p>Sitio de turismo con filtros y llamadas a la acción claras para aumentar conversiones.</p>
+                            <span><i class="fa-solid fa-arrow-right-long"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer id="contact" class="min-h-full w-full flex grid col-12 justify-content-center pb-8 pt-8 lg:text-center">
+            <div class="social__media col-12 md:col-4 flex flex-column justify-content-between">
+                <h3>Encuéntrame en</h3>
+                <p>Redes · Ciberseguridad · Dev Web · AWS · Power BI</p>
+                <div class="social__mediaIcons mt-5 flex lg:justify-content-center gap-4">
+                    <a href="https://wa.me/5930992442247?text=Hola%20Yandri%2C%20vi%20tu%20portafolio" target="_blank" class="social-icon whatsapp-icon"><i class="fa-brands fa-whatsapp"></i><span class="social-tooltip">WhatsApp</span></a>
+                    <a href="https://www.facebook.com/yandri.bueleroman?locale=es_LA" target="_blank" class="social-icon facebook-icon"><i class="fa-brands fa-facebook"></i><span class="social-tooltip">Facebook</span></a>
+                    <a href="https://www.linkedin.com/in/yandri-paul-buele-rom%C3%A1n-8971b7253/" target="_blank" class="social-icon linkedin-icon"><i class="fa-brands fa-linkedin-in"></i><span class="social-tooltip">LinkedIn</span></a>
+                    <a href="https://github.com/Yandri007" target="_blank" class="social-icon github-icon"><i class="fa-brands fa-github"></i><span class="social-tooltip">GitHub</span></a>
+                </div>
+            </div>
+            <div class="contact col-12 sm:col-6 sm:pt-0 md:pt-2 md:col-4 flex flex-column justify-content-between md:align-items-center">
+                <h3>Contacto</h3>
+                <div class="phone__number flex align-items-center gap-2"><i class="fa-solid fa-phone"></i><p>+593 0995 833 657</p></div>
+                <div class="email flex align-items-center gap-2"><i class="fa-solid fa-envelope"></i><p>yandribuele473@gmail.com</p></div>
+                <a href="https://wa.me/5930992442247?text=Hola%20Yandri%2C%20vi%20tu%20portafolio" target="_blank" class="cursor-pointer text-center col-6 sm:col-8 xl:col-6 mt-3 no-underline border-round-lg whatsapp-contact-btn">
+                    <i class="fa-brands fa-whatsapp"></i> Escríbeme por WhatsApp
+                </a>
+                <a href="mailto:yandribuele473@gmail.com" class="cursor-pointer text-center col-4 sm:col-6 xl:col-4 mt-3 no-underline border-round-lg">
+                    <i class="fa-solid fa-message"></i> Escríbeme
+                </a>
+            </div>
+            <div class="my__services col-12 sm:col-6 sm:p-0 md:col-4 md:pt-2 md:align-items-center flex flex-column justify-content-between">
+                <h3>Mis áreas</h3>
+                <p>Redes (Cisco · EIGRP · HSRP)</p>
+                <p>Ciberseguridad / Hacking Ético</p>
+                <p>AWS Cloud · Power BI</p>
+                <p>Desarrollo Web (React · Angular)</p>
+                <p>Marketing Digital · Analítica Web</p>
+            </div>
+        </footer>
+    </div>
+
+</body>
+<script>
+    const filterContainer = document.querySelector(".gallery__categories");
+    const galleryItems = document.querySelectorAll(".project__card");
+    filterContainer.addEventListener("click", (event) => {
+        if (event.target.classList.contains("filter-item")) {
+            filterContainer.querySelector(".active").classList.remove("active");
+            event.target.classList.add("active");
+            const filterValue = event.target.getAttribute("data-filter");
+            galleryItems.forEach(item => {
+                if (item.classList.contains(filterValue) || filterValue === "all") {
+                    item.classList.remove("hide"); item.classList.add("show");
+                } else {
+                    item.classList.remove("show"); item.classList.add("hide");
+                }
+            });
+        }
+    });
+    function scrollToSection(sectionId) {
+        document.getElementById(sectionId).scrollIntoView({ behavior: "smooth" });
+    }
+    document.addEventListener('DOMContentLoaded', function () {
+        const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+        }, observerOptions);
+        document.querySelectorAll('.certificate__card, .card, .project__card, .cert__item').forEach(el => observer.observe(el));
+    });
+</script>
+</html>
